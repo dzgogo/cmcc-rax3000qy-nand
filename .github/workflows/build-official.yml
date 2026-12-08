@@ -24,8 +24,10 @@ on:
         type: boolean
       ssh:
         description: '是否开启 SSH 调试（debug）'
-        required: false
-        default: 'false'
+        #required: false
+        required: true
+        #default: 'false'
+        default: 'true'
         type: boolean
 
 env:
